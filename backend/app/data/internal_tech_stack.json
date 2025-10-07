@@ -1,0 +1,7432 @@
+[
+  {
+    "name": ".Net core 2.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": ".Net core 3.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": ".Net core 5.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": ".Net Framework",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": ".Net Framework 2.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": ".Net Framework 3.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": ".Net Framework 4.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": ".Net Framework 4.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": ".Net Framework 4.5.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": ".Net Framework 4.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": ".Net Framework 4.6.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": ".Net Framework 4.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": ".Net Framework 4.7.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": ".Net Framework 4.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Aandc",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework"
+    ]
+  },
+  {
+    "name": "ABAP",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Active Directory",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Adobe Air",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "Adobe Flash",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework"
+    ]
+  },
+  {
+    "name": "AIX",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "AIX 7.1 TL4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "AIX 7.1 TL5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "AIX 7.2 TL5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Alliance Access 7.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework",
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "Alliance Warehouse 2.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Alliance Web Platform 7.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Alliance Web Platform 7.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Alpine",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Alpine  3.14",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Alpine 3.14",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Android OS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Angular",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 11",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 11.2.13",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Angular 11.2.14",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Angular 12",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 13",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 14",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 15.0.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 15.2.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Angular 15.2.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Angular 16",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 17",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 18",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 18.0.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 18.2.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Angular 5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Angular 6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Angular 7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Angular 9",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "AngularJS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "framework"
+    ]
+  },
+  {
+    "name": "AngularJS 1.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "AngularJS 1.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "AngularJS 1.5.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Apache",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "Apache Flume 1.9.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Hadoop 3.1.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Hadoop 6.3.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Hive 2.1.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache HTTP Server",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "Apache HTTP Server 2.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Impala 3.2.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Kafka",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "Apache Kafka 2.6.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Kafka 3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Kafka 3.0.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Kafka 3.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Spark 2.4.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Sqoop 1.4.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Apache Tomcat Connectors 1.2.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "API Secret Key",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Apple OS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Application Manager",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "AS/400 R7V4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "ASP.NET",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "backend"
+    ]
+  },
+  {
+    "name": "ASP.NET 4.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "ASP.NET 4.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "ASP.NET 4.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "ASP.NET 4.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "ASP.NET 5.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Bash 4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Beats",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "Biometrics (Face/Finger Scan)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Bootstrap",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Bootstrap 3.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Bootstrap 3.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Bootstrap 4.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Bootstrap 5.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C c2x",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "backend"
+    ]
+  },
+  {
+    "name": "C# 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "C# 8.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "backend"
+    ]
+  },
+  {
+    "name": "C#.NET (.Net Framework 4.5)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "C#.NET (tied to .Net Framework 4.6)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "C#.NET (with .Net Core 2.2)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET (with .Net Framework 4.0)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET (บน .Net Framework 4.5)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET 10.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET 2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET 2.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET 4.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "C#.NET 4.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "C#.NET 7.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET 7.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET 8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C#.NET 8.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C++",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "backend"
+    ]
+  },
+  {
+    "name": "C++ 9.0.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "C++.NET",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "backend"
+    ]
+  },
+  {
+    "name": "Certificated",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Cloudera Manager",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "Cognos",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Cognos 11.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Confluent Kafka 5.5.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Couchbase",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "Couchbase 6.0.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Couchbase 6.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Crystal Report",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "CSS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language"
+    ]
+  },
+  {
+    "name": "CSS 2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "CSS 2.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Customise Framework",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Dart 2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "DataStage",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "DataStage 11.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "DataStage 11.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "DB2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "DB2 10.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "DB2 10.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "DB2 10.5.0.9",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "DB2 11.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "DB2 9.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Dyanatrace",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "Dynatrace",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "E-mail OTP",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "EJB 3.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Elastic 8.6.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Elasticsearch",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "Elasticsearch Logstash Kibana",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "Enscribe",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "EnScript",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "ESQL 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Ghostscript",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Glassfish 2.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Go",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "framework"
+    ]
+  },
+  {
+    "name": "Go 1.12",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Go 1.13",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Go 1.14",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Go 1.15",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Go 1.16",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Go 1.17",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Go 1.18",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Go 1.21",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "GO 1.22",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Go 1.23",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Go 1.23.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Google Cloud Identity",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Google email account",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Grafana",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "Grafana 5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Grafana 7.0.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Grails 1.X",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Groovy 4.0.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "GTM",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "Hibernate",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Hibernate 4.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "HP Diag",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "HP Nonstop J06.23.01",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "HP OMW",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "HP Operation Manager",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "HP-UX",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "HTML",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language"
+    ]
+  },
+  {
+    "name": "HTML 5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "HTML5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "HTML5 5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "i-Sprint",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "IAM",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "IBM WebSphere",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "IIAS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "IIS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "IIS (version related to Windows Server 2012)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "IIS 10.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "IIS 6.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "IIS 7.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "IIS 8.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "iReport 5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "iReport 5.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "iReport 5.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JasperReports",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "JasperReports 6.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JasperReports 6.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JasperReports 6.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "Java (Unknown Version)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Java (version unspecified)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Java (เวอร์ชันไม่ระบุ)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Java (ไม่ระบุเวอร์ชัน)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "backend"
+    ]
+  },
+  {
+    "name": "Java 1.10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Java 1.11",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Java 1.11 (interpreted as Java 11)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 1.11 (สันนิษฐานว่าเป็น Java 11)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 1.15",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 1.16",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 1.17",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JAVA 1.18",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Java 1.21",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 1.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "Java 1.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JAVA 1.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "JAVA 1.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "JAVA 1.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Java 1.9",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 11",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 16",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 18",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java 8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Java applet 6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Java applet 7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JavaMelody",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "JavaScript",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "JavaScript ES13",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JavaScript ES2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JavaScript ES5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "JavaScript ES6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "JBoss",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "JBoss 5.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JBoss 6.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JBoss 6.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JBoss 6.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned",
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "JBoss 7.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JBoss 7.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JBoss 7.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JBoss 7.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JBoss 7.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JBoss 7.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "jQuery",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "framework"
+    ]
+  },
+  {
+    "name": "JQuery 1.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "jQuery 1.10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "JQuery 1.12",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "jQuery 1.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "jQuery 1.4.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "jQuery 1.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "jQuery 1.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "jQuery 1.8.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "jQuery 1.9",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "jQuery 3.3.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "jQuery 3.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "jQuery 3.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "JSF 1.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JSF 2.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JSP",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language"
+    ]
+  },
+  {
+    "name": "JSP 1.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JSP 2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JSP 2.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "JSP 2.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JSP 3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JWS 3.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "JWT",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "KeyCloak",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "KeyCloak 7.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kibana",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "Kong",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "Kong 2.0.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kong 2.4.1-alpine",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kong 2.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kong 2.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kong 2.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kong 2.8.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kong 3.2.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kotlin",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "Kotlin 1.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Kotlin 1.5.20",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kotlin 1.6.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kotlin 1.6.10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Kotlin 1.6.21",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "Kotlin 1.8.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Kubernetes",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Kubernetes (Missing OS)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.11",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.14",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.17",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.17.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.18",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned",
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.18.16",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.20",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned",
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.20.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.21",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.24",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.25",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.25.10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.27.16",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.28.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned",
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.29",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Kubernetes 1.9",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "LDAP",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "LDAP  11",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access",
+      "versioned"
+    ]
+  },
+  {
+    "name": "LDAP กรมตำรวจ",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Linux Debian 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux Redhat",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Linux RedHat 5.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 6.10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 6.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 6.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 6.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 7.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 7.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 7.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 7.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 7.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 7.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 7.9",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 8.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 8.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 8.10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 8.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 8.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 8.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 8.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 8.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 8.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 8.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 9.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 9.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Linux RedHat 9.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Log4j",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Log4j 1.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Log4j 1.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Log4j 2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging",
+      "versioned"
+    ]
+  },
+  {
+    "name": "logback",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "logback 1.1.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging",
+      "versioned"
+    ]
+  },
+  {
+    "name": "logback 1.2.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Logstash",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "M Language",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Magento 2.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "MariaDB 10.11",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB 10.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB 10.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB 10.3.28",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB 10.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB 10.4.13",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB 10.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB 10.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB 10.6.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB 10.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MariaDB 11.4 (LTS)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MongoDB",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "MongoDB 2.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MongoDB 3.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MongoDB 4.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MongoDB 5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MongoDB 6.0.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MongoDB 7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "MS SQL Server (เวอร์ชันไม่ระบุ)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2008",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2012",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2012 SP1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2012 SP4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2014",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2014 SP3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2016",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2016 SP2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2016 SP3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2017",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2017 (RTM)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2019",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS SQL Server 2022",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS Windows 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS Windows 7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS Windows Server",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "MS Windows Server 2003",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS Windows Server 2008",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS Windows Server 2012",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS Windows Server 2014",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS Windows Server 2016",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS Windows Server 2017",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS Windows Server 2019",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MS Windows Server 2022",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MySQL",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "MySQL 5.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MySQL 8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MySQL 8.0.31",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MySQL 8.0.33",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "MySQL 8.4.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Next.js",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "framework"
+    ]
+  },
+  {
+    "name": "Next.js 14",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Next.js 15.1.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Nginx",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "Nginx 1.16.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Nginx 1.17.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Nginx 1.18",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Nginx 1.2.9",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Nginx 1.20.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Nginx 1.21.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Nginx 1.8.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "NGINX Ingress",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "No Authentication",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Node JS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Node JS 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Node JS 12",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Node JS 14",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Node JS 16",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Node JS 18",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "NodeJS 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "NodeJS 16",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "None",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "None Back-end Development Framework",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "None Front-end Development Framework",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework"
+    ]
+  },
+  {
+    "name": "None specified",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework"
+    ]
+  },
+  {
+    "name": "None/Not Specified",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "backend",
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Nuxtjs 2.15.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "OAuth",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Openway",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Oracle BI",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Oracle Database",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "Oracle Database 10g",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Oracle Database 11g",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Oracle Database 12.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Oracle Database 12c",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Oracle Database 12c_R2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Oracle Database 19c",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Oracle E-Business Suite",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "backend",
+      "language",
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "Oracle E-Business Suite 12.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Oracle Exadata",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "Oracle Exadata 19c",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Oracle Linux 7.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "People Code",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "People Tool",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "PeopleCode 5.59",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Perl 5.28",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PHP",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "backend"
+    ]
+  },
+  {
+    "name": "PHP 5.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PHP 7.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PHP 8.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PIN",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "PL/SQL",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "PL/SQL 15",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "PostgreSQL 10.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 10.11",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 10.14",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 11.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 11.17",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 11.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 12.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 13.12",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 13.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 13.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 14.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 14.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 15.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 15.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 15.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 15.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 15.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 15.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 16.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 16.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 17",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 17.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 17.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PostgreSQL 9.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "PowerBuilder",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "PrimeFace 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Prognosis 14.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Prometheus",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "Proprietary",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "Proprietory",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "PRTG",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "PSL",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "PSL 3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Python",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Python 2.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Python 3.10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Python 3.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Python 3.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Python 3.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Python 3.9",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "React",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "React 16",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "React 17",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "React 18.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "React 18.3.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "React JS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework"
+    ]
+  },
+  {
+    "name": "React JS 16.13",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "React JS 16.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "React JS 16.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "React JS 17",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "React JS 18",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "React Native",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Redis",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "name": "Redis 2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Redis 5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Redis 6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Redis 6.2.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Redis 7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Redux 4.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Redux 4.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Richfaces",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Richfaces 4.5.17",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "SAS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "SAS 9.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "SAS 9.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Self Authentication (Username/Password)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Shell Script",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "framework"
+    ]
+  },
+  {
+    "name": "SIEM",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "Site Scope",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "SMS OTP",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Solaris",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Spring",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Spring 1.2.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring 2.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring 2.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring 3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring 3.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Spring 4.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring 4.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring 4.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring 4.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Spring 5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring 5.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring 5.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring 5.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Spring Boot",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Spring Boot 1.4.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring Boot 1.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend",
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned",
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.2.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.5.12",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.6.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Spring Boot 2.7.18",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring Boot 3.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring Boot 3.2.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring Boot 3.3.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Spring MVC 4.3.13",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "SQL",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "framework"
+    ]
+  },
+  {
+    "name": "SQL 2019",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "SQL Server 2017 (RTM)",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "SQL Server 2022",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Struts",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "backend"
+    ]
+  },
+  {
+    "name": "Struts 1.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Struts 1.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Struts 1.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Struts 1.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Struts 2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Struts 2.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Struts 2.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Struts 2.3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "Struts 2.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Struts 2.5.29",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Sun Sparc",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Swift",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "framework"
+    ]
+  },
+  {
+    "name": "Swift 4.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Swift 5.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Swift 5.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Swift 5.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Swift 5.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Swift 5.9",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Swing",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework"
+    ]
+  },
+  {
+    "name": "Sysdig",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  },
+  {
+    "name": "Tableau",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework"
+    ]
+  },
+  {
+    "name": "TAL",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language"
+    ]
+  },
+  {
+    "name": "Thymeleaf 2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Thymeleaf 3.0.15",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Token",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "Tomcat",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "Tomcat 6.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Tomcat 7.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Tomcat 8.5.14",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Tomcat 8.5.76",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Tomcat 9.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned",
+      "database"
+    ]
+  },
+  {
+    "name": "Tomcat 9.0.82",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Tomcat 9.0.84",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Twisted 21.7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Framework",
+    "tags": [
+      "backend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "TypeScript",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language"
+    ]
+  },
+  {
+    "name": "TypeScript 2.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "TypeScript 3.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "TypeScript 4.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "TypeScript 4.1.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "TypeScript 4.9.4",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "TypeScript 4.9.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Ubuntu",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "Ubuntu 16.04.4 LTS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Ubuntu 18.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Ubuntu 22.04 LTS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Vault",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Access Management",
+    "tags": [
+      "security",
+      "access"
+    ]
+  },
+  {
+    "name": "VB",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language"
+    ]
+  },
+  {
+    "name": "VB 6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned",
+      "backend"
+    ]
+  },
+  {
+    "name": "VB 6 6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "VB.NET",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "backend"
+    ]
+  },
+  {
+    "name": "VB.NET 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "VB.NET 7",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Vertica 11.0.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "VMware",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "OperatingSystem",
+    "tags": [
+      "os",
+      "infrastructure"
+    ]
+  },
+  {
+    "name": "VoltDB 10.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Database",
+    "tags": [
+      "database",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Vue.JS",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "framework"
+    ]
+  },
+  {
+    "name": "Vue.JS 2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Vue.JS 2.6",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Vue.JS 2.8",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Vue.JS 3",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Languages",
+    "tags": [
+      "frontend",
+      "language",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Vue.JS 3.0",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Vue.JS 3.2",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "Vuetify 2.6.5",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Front-end Development Framework",
+    "tags": [
+      "frontend",
+      "framework",
+      "versioned"
+    ]
+  },
+  {
+    "name": "WebLogic",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services"
+    ]
+  },
+  {
+    "name": "WebLogic 8.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "WildFly 17",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "WildFly 26.1",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Edge Services",
+    "tags": [
+      "edge",
+      "services",
+      "versioned"
+    ]
+  },
+  {
+    "name": "WORKFLOW IIB 10",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Back-end Development Languages",
+    "tags": [
+      "backend",
+      "language",
+      "versioned",
+      "framework"
+    ]
+  },
+  {
+    "name": "Zabbix",
+    "aliases": [],
+    "owner": "Unassigned",
+    "description": "",
+    "category": "Monitoring_Loging",
+    "tags": [
+      "monitoring",
+      "logging"
+    ]
+  }
+]

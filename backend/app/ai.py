@@ -1,4 +1,5 @@
-﻿import json
+﻿import asyncio
+import json
 import re
 import logging
 from pathlib import Path  # Import Path for file operations
@@ -16,6 +17,13 @@ from .settings import settings
 # from .db import engine
 
 logger = logging.getLogger(__name__)
+
+_GOOGLE_API_KEYS: List[str] = settings.google_api_keys_list()
+if not _GOOGLE_API_KEYS and settings.google_api_key:
+    _GOOGLE_API_KEYS = [settings.google_api_key]
+_GOOGLE_API_KEYS = [item for item in _GOOGLE_API_KEYS if item]
+_GOOGLE_KEY_LOCK = asyncio.Lock()
+_GOOGLE_KEY_CURSOR = 0
 
 # -----------------------------
 # Constants & mappings
@@ -594,6 +602,23 @@ def _normalize_google_model_name(model: str | None) -> List[str]:
 
     return candidates
 
+def _mask_api_key(value: str) -> str:
+    if not value:
+        return "<empty>"
+    if len(value) <= 6:
+        return value[:2] + "***"
+    return f"{value[:3]}...{value[-3:]}"
+
+async def _reserve_google_key_start() -> int:
+    """Return the starting index for Google API key rotation."""
+    if len(_GOOGLE_API_KEYS) <= 1:
+        return 0
+    async with _GOOGLE_KEY_LOCK:
+        global _GOOGLE_KEY_CURSOR
+        start = _GOOGLE_KEY_CURSOR
+        _GOOGLE_KEY_CURSOR = (_GOOGLE_KEY_CURSOR + 1) % len(_GOOGLE_API_KEYS)
+        return start
+
 async def _call_huggingface(model: str, prompt: str, *, timeout: float) -> Tuple[str | None, Dict[str, Any] | None]:
     "Call the Hugging Face Inference API for text generation."
     token = settings.huggingface_api_token
@@ -744,14 +769,14 @@ async def _call_google(
     temperature: float,
     fallbacks: List[str] | None = None,
 ) -> Tuple[str | None, Dict[str, Any] | None]:
-    """Call Google AI API with proper error handling."""
-    api_key = settings.google_api_key
-    if not api_key:
+    """Call Google AI API with key rotation and graceful fallbacks."""
+    api_keys = list(_GOOGLE_API_KEYS)
+    if not api_keys:
         logger.info("Google API key not configured")
         return None, None
 
     endpoint = settings.google_api_endpoint.rstrip("/")
-    
+
     raw_models = [model]
     if fallbacks:
         raw_models.extend(fallbacks)
@@ -764,40 +789,95 @@ async def _call_google(
         logger.warning("No Google AI models to try after normalization.")
         return None, None
 
-    for m in models_to_try:
-        url = f"{endpoint}/models/{m}:generateContent?key={api_key}"
-        payload = {
-            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": max(0.0, min(1.0, temperature)), "topP": 0.95, "maxOutputTokens": 1024},
-        }
+    start_index = await _reserve_google_key_start()
+    total_keys = len(api_keys)
+    rotation_errors: List[str] = []
 
-        try:
-            async with httpx.AsyncClient(timeout=settings.google_timeout_seconds) as client:
-                resp = await client.post(url, json=payload)
-                resp.raise_for_status()
-                data = resp.json()
-                text = _google_extract_text(data)
-                if text:
-                    logger.debug("Successfully called Google AI with model: %s", m)
-                    return text, data
-        except httpx.TimeoutException:
-            logger.warning("Google AI request timed out with model: %s", m)
-            # Continue to next model if timeout
-            continue
-        except httpx.HTTPStatusError as e:
+    for attempt in range(total_keys):
+        key_index = (start_index + attempt) % total_keys
+        api_key = api_keys[key_index]
+        masked_key = _mask_api_key(api_key)
+        key_failed = False
+
+        for m in models_to_try:
+            url = f"{endpoint}/models/{m}:generateContent?key={api_key}"
+            payload = {
+                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                "generationConfig": {
+                    "temperature": max(0.0, min(1.0, temperature)),
+                    "topP": 0.95,
+                    "maxOutputTokens": 1024,
+                },
+            }
+
             try:
-                body = e.response.text
-            except Exception:
-                body = "<no-body>"
-            logger.warning("Google AI HTTP error with model %s: %s - %s", m, e.response.status_code, body)
-            # Continue to next model if HTTP error
+                async with httpx.AsyncClient(timeout=settings.google_timeout_seconds) as client:
+                    resp = await client.post(url, json=payload)
+                    resp.raise_for_status()
+                    data = resp.json()
+                    text = _google_extract_text(data)
+                    if text:
+                        logger.debug(
+                            "Successfully called Google AI with model %s using key index %s",
+                            m,
+                            key_index,
+                        )
+                        if isinstance(data, dict):
+                            meta = data.setdefault("_meta", {})
+                            if isinstance(meta, dict):
+                                meta["google_api_key_index"] = key_index
+                        return text, data
+            except httpx.TimeoutException:
+                logger.warning(
+                    "Google AI request timed out with model %s using key %s",
+                    m,
+                    masked_key,
+                )
+                continue
+            except httpx.HTTPStatusError as e:
+                try:
+                    body = e.response.text
+                except Exception:
+                    body = "<no-body>"
+                status = e.response.status_code
+                logger.warning(
+                    "Google AI HTTP error with model %s using key %s: %s - %s",
+                    m,
+                    masked_key,
+                    status,
+                    body,
+                )
+                if status in {401, 403, 429}:
+                    rotation_errors.append(f"{masked_key}:{status}")
+                    key_failed = True
+                    break
+                continue
+            except httpx.RequestError as e:
+                logger.warning(
+                    "Google AI request error with key %s: %s",
+                    masked_key,
+                    e,
+                )
+                rotation_errors.append(f"{masked_key}:request-error")
+                key_failed = True
+                break
+            except Exception as e:
+                logger.exception(
+                    "Error calling Google AI with model %s using key %s: %s",
+                    m,
+                    masked_key,
+                    e,
+                )
+                rotation_errors.append(f"{masked_key}:exception")
+                key_failed = True
+                break
+
+        if key_failed:
             continue
-        except Exception as e:
-            logger.exception("Error calling Google AI with model %s: %s", m, e)
-            # Continue to next model if other exception
-            continue
-    
+
     logger.warning("All Google AI models failed or returned empty responses.")
+    if rotation_errors:
+        logger.warning("Google API key rotation errors: %s", ", ".join(rotation_errors))
     return None, None
 
 def _google_extract_text(data: Dict[str, Any]) -> str | None:

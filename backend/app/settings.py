@@ -23,9 +23,10 @@ class Settings(BaseSettings):
 
     # Gemini / Google Generative AI
     google_api_key: str | None = Field(None, alias="GOOGLE_API_KEY")
+    google_api_keys_raw: str | None = Field(None, alias="GOOGLE_API_KEYS")
     gemini_api_key: str | None = Field(None, alias="GEMINI_API_KEY")  # Keep for legacy .env files
     google_model_name: str = Field("gemini-2.5-flash", alias="GOOGLE_MODEL_NAME")
-    google_model_fallbacks: str = Field("gemini-1.5-flash", alias="GOOGLE_MODEL_FALLBACKS")
+    google_model_fallbacks: str = Field("", alias="GOOGLE_MODEL_FALLBACKS")
     google_timeout_seconds: float = Field(45.0, alias="GOOGLE_TIMEOUT_SECONDS")
     google_api_endpoint: str = Field("https://generativelanguage.googleapis.com/v1beta", alias="GOOGLE_API_ENDPOINT")
 
@@ -67,6 +68,17 @@ class Settings(BaseSettings):
 
     def google_model_fallback_list(self) -> List[str]:
         return [item.strip() for item in (self.google_model_fallbacks or "").split(",") if item.strip()]
+
+    def google_api_keys_list(self) -> List[str]:
+        keys: List[str] = []
+        raw = self.google_api_keys_raw or ""
+        for item in raw.split(","):
+            candidate = item.strip()
+            if candidate and candidate not in keys:
+                keys.append(candidate)
+        if self.google_api_key and self.google_api_key not in keys:
+            keys.append(self.google_api_key)
+        return keys
 
     def groq_model_fallback_list(self) -> List[str]:
         return [item.strip() for item in (self.groq_model_fallbacks or "").split(",") if item.strip()]

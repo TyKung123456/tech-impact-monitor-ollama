@@ -10,7 +10,7 @@ import logging
 
 from .settings import settings
 from .db import Base, engine, get_db
-from .models import Article, Technology, ArticleTech
+from .models import Article, Technology, ArticleTech, WebScraping
 from .schemas import ArticleIn, SearchResponse, ArticleOut, AnalysisResult, AnalysisRequest, URLAnalysisRequest
 from .ai import (
     load_internal_systems,
@@ -163,7 +163,7 @@ def list_articles(
     sort: str = "-published_at",
     impact_level: Optional[str] = None,
 ):
-    """à¸”à¸¶à¸‡à¸‚à¹‰à¸­à¸¡à¸¹à¸¥à¸šà¸—à¸„à¸§à¸²à¸¡à¸ˆà¸²à¸ VIEW `v_articles_enriched` à¸žà¸£à¹‰à¸­à¸¡ hardening à¹ƒà¸«à¹‰ hash à¹€à¸›à¹‡à¸™à¸ªà¸•à¸£à¸´à¸‡à¹€à¸ªà¸¡à¸­"""
+    """ดึงข้อมูลบทความจาก VIEW `v_articles_enriched` พร้อม hardening ให้ hash เป็นสตริงเสมอ­"""
     # Base SELECT from the view to avoid multi-join complexity in app code
     base_query = text(
         """
@@ -316,7 +316,7 @@ def list_scrape_to_articles(
     limit: int = 50,
     offset: int = 0,
 ):
-    """à¸”à¸¶à¸‡à¸‚à¹‰à¸­à¸¡à¸¹à¸¥à¸ˆà¸²à¸ v_scrape_to_articles VIEW à¹€à¸žà¸·à¹ˆà¸­à¸•à¸£à¸§à¸ˆà¸ªà¸­à¸šà¸à¸²à¸£à¹à¸¡à¹‡à¸› ETL"""
+    """ดึงข้อมูลจาก v_scrape_to_articles VIEW เพื่อตรวจสอบการแม็ป ETL"""
 
     base_query = text(
         """
@@ -383,7 +383,7 @@ def list_scrape_to_articles(
 # ------------------------------
 @app.post("/web-scraping")
 def create_web_scraping(item: dict, db: Session = Depends(get_db)):
-    """à¹€à¸žà¸´à¹ˆà¸¡à¸‚à¹‰à¸­à¸¡à¸¹à¸¥à¸”à¸´à¸šà¸ˆà¸²à¸à¸à¸²à¸£à¸ªà¹à¸„à¸£à¸›à¸¥à¸‡à¸•à¸²à¸£à¸²à¸‡ web_scraping"""
+    """เพิ่มข้อมูลดิบจากการสแครปลงตาราง web_scraping"""
 
     result = db.execute(
         text(
@@ -434,7 +434,7 @@ def list_web_scraping(
     limit: int = 50,
     offset: int = 0,
 ):
-    """à¸”à¸¶à¸‡à¸‚à¹‰à¸­à¸¡à¸¹à¸¥à¸ˆà¸²à¸à¸•à¸²à¸£à¸²à¸‡ web_scraping"""
+    """ดึงข้อมูลจากตาราง web_scraping"""
 
     conditions: List[str] = []
     params: dict = {}
@@ -634,16 +634,30 @@ async def analyze(item: AnalysisRequest, db: Session = Depends(get_db)):
     analysis_url = (item.url or "").strip() if item.url else None
 
     if item.article_id:
+        # Retain compatibility with existing clients that pass Article IDs,
+        # while still allowing analysis from raw web scraping rows when needed.
         article = db.query(Article).filter(Article.id == item.article_id).first()
-        if not article:
+        scraped = None if article else db.query(WebScraping).filter(WebScraping.id == item.article_id).first()
+
+        if not article and not scraped:
             raise HTTPException(status_code=404, detail="Article not found")
-        article_url = (article.url or "").strip() if article.url else None
-        if article_url and not analysis_url:
-            analysis_url = article_url
-        if not title:
-            title = article.title or ""
-        if not text_body:
-            text_body = (article.text or "") or (article.reason or "")
+
+        if article:
+            article_url = (article.canonical_url or article.url or "").strip()
+            if article_url and not analysis_url:
+                analysis_url = article_url
+            if not title:
+                title = (article.title or "").strip()
+            if not text_body:
+                text_body = ((article.text or "") or (article.reason or "")).strip()
+        else:
+            scraped_url = (scraped.canonical_url or scraped.url or "").strip()
+            if scraped_url and not analysis_url:
+                analysis_url = scraped_url
+            if not title:
+                title = (scraped.title or "").strip()
+            if not text_body:
+                text_body = (scraped.content or "").strip()
 
     if not title or not text_body:
         raise HTTPException(status_code=400, detail="title and text are required for analysis")

@@ -1,11 +1,10 @@
 ﻿from celery import Celery
-from sqlalchemy.orm import Session, load_only
+from sqlalchemy.orm import Session
 from datetime import datetime
 import hashlib
-from app.db import SessionLocal, engine
-from sqlalchemy import inspect
+from app.db import SessionLocal
+from sqlalchemy import text
 from app.models import Article, Technology, ArticleTech
-from app.settings import settings
 from app.workers.scraping.fetcher import fetch_html
 from app.workers.scraping.extract import extract_article
 import asyncio
@@ -24,33 +23,6 @@ from app.ai import (
 
 celery = Celery(__name__)
 celery.config_from_object("celeryconfig")
-
-
-
-_ARTICLE_COLUMNS_CACHE: set[str] | None = None
-
-def _get_article_columns() -> set[str]:
-    """Return the set of column names currently available on the articles table."""
-    global _ARTICLE_COLUMNS_CACHE
-    if _ARTICLE_COLUMNS_CACHE is None or not _ARTICLE_COLUMNS_CACHE:
-        try:
-            inspector = inspect(engine)
-            _ARTICLE_COLUMNS_CACHE = {col["name"] for col in inspector.get_columns("articles")}
-        except Exception:
-            _ARTICLE_COLUMNS_CACHE = set()
-    return _ARTICLE_COLUMNS_CACHE
-
-
-def _build_load_only_attrs() -> list:
-    columns = _get_article_columns()
-    desired = ("id", "title", "text", "url", "canonical_url", "topic", "reason", "impact_score", "published_at")
-    attrs = []
-    for name in desired:
-        if name in columns:
-            attrs.append(getattr(Article, name))
-    return attrs
-
-
 
 @celery.task(bind=True, autoretry_for=(Exception,), retry_backoff=True, retry_kwargs={"max_retries": 5})
 def process_url(self, url: str):
@@ -71,7 +43,7 @@ def analyze_url_task(self, url: str):
 @celery.task(bind=True, autoretry_for=(Exception,), retry_backoff=True, retry_kwargs={"max_retries": 5})
 def process_all_news_for_analysis_task(self):
     """
-    Celery task to trigger AI analysis for all news articles in the database.
+    Celery task to trigger AI analysis for all pending web_scraping records and persist the results.
     """
     db: Session = SessionLocal()
     processed_count = 0
@@ -81,42 +53,52 @@ def process_all_news_for_analysis_task(self):
     internal_systems = load_internal_systems()
     tech_stack_prompt = get_internal_systems_prompt(internal_systems) if internal_systems else None
 
-    article_columns = _get_article_columns()
-    load_only_attrs = _build_load_only_attrs()
-    supports_analysis_flag = "analysis" in article_columns
-    supports_error_field = "error_message" in article_columns
-    supports_reason = "reason" in article_columns
-    supports_topic = "topic" in article_columns
-    supports_impact_score = "impact_score" in article_columns
-    supports_updated_at = "updated_at" in article_columns
-
     try:
-        query = db.query(Article)
-        if load_only_attrs:
-            query = query.options(load_only(*load_only_attrs))
+        rows = db.execute(
+            text(
+                """
+                SELECT id, url, canonical_url, title, content, published_at,
+                       source_name, source_url, hash
+                FROM web_scraping
+                WHERE analysis = false
+                ORDER BY created_at ASC
+                """
+            )
+        ).fetchall()
 
-        if supports_analysis_flag:
-            articles_to_analyze = query.filter(Article.analysis == False).all()
-        else:
-            articles_to_analyze = query.all()
-
-        for article in articles_to_analyze:
+        for row in rows:
             processed_count += 1
+            scraping_id = row.id
             try:
-                title = (getattr(article, "title", "") or "").strip()
-                text_body = (getattr(article, "text", "") or "").strip()
+                db.execute(
+                    text(
+                        """
+                        UPDATE web_scraping
+                        SET status = 'processing',
+                            processed_at = CURRENT_TIMESTAMP,
+                            analysis = false
+                        WHERE id = :id
+                        """
+                    ),
+                    {"id": scraping_id},
+                )
+                db.commit()
 
-                if not title or not text_body:
-                    raise ValueError(f"Article {getattr(article, 'id', 'unknown')} missing title or text for analysis")
+                raw_title = (row.title or "").strip()
+                safe_title = raw_title if raw_title else (row.url or f"Scraped news #{scraping_id}")
+                raw_content = row.content or ""
+                safe_text = raw_content.strip() or safe_title
 
-                topic, score, _classification_meta = asyncio.run(llm_classify_and_score(title, text_body))
+                topic, score, _classification_meta = asyncio.run(
+                    llm_classify_and_score(safe_title, safe_text)
+                )
 
-                matches = compare_internal(f"{title}\n{text_body}", internal_systems)
+                matches = compare_internal(f"{safe_title}\n{safe_text}", internal_systems)
 
-                summary, actions, severity, confidence, _summary_meta = asyncio.run(
+                summary, actions, severity, _confidence, _summary_meta = asyncio.run(
                     generate_impact_summary(
-                        title=title,
-                        text=text_body,
+                        title=safe_title,
+                        text=safe_text,
                         matches=matches,
                         topic=topic,
                         impact_score=score,
@@ -131,15 +113,15 @@ def process_all_news_for_analysis_task(self):
                     llm_score=score,
                     severity=severity,
                     topic=topic,
-                    title=title,
-                    text=text_body,
+                    title=safe_title,
+                    text=safe_text,
                     matches=matches,
                 )
 
                 if effective_score > 85 and impacted_systems:
                     email_subject, email_body = build_high_impact_email(
-                        title=title,
-                        url=getattr(article, "url", None),
+                        title=safe_title,
+                        url=(row.url or row.canonical_url or None),
                         topic=topic,
                         summary=summary,
                         actions=actions or [],
@@ -148,45 +130,125 @@ def process_all_news_for_analysis_task(self):
                     )
                     asyncio.run(send_email_notification(email_subject, email_body))
 
-                if supports_topic:
-                    article.topic = topic
-                if supports_impact_score:
-                    article.impact_score = effective_score
-                if supports_reason:
-                    article.reason = summary
-                if supports_analysis_flag:
-                    article.analysis = True
-                if supports_updated_at:
-                    article.updated_at = datetime.utcnow()
-                if supports_error_field:
-                    article.error_message = None
+                matched_names = [m.get("name") for m in matches if m.get("name")]
+                reason_parts: list[str] = []
+                if summary:
+                    reason_parts.append(summary)
+                if matched_names:
+                    reason_parts.append("Matched technologies: " + ", ".join(matched_names))
+                if actions:
+                    reason_parts.append("Recommended actions: " + "; ".join(actions))
+                reason_text = " ".join(reason_parts).strip()
+                if not reason_text:
+                    reason_text = "AI analysis completed without additional notes."
 
-                db.add(article)
+                source_name = (row.source_name or "").strip()
+                source_id = None
+                if source_name:
+                    source_id = db.execute(
+                        text("SELECT id FROM sources WHERE name = :name"),
+                        {"name": source_name},
+                    ).scalar()
+                    if not source_id:
+                        base_url = (row.source_url or row.url or "").strip() or source_name
+                        source_id = db.execute(
+                            text(
+                                """
+                                INSERT INTO sources (name, base_url, enabled)
+                                VALUES (:name, :base_url, true)
+                                ON CONFLICT (name) DO UPDATE
+                                    SET base_url = EXCLUDED.base_url,
+                                        updated_at = CURRENT_TIMESTAMP,
+                                        enabled = true
+                                RETURNING id
+                                """
+                            ),
+                            {"name": source_name, "base_url": base_url},
+                        ).scalar()
+
+                canonical_raw = (row.canonical_url or "").strip()
+                canonical_url = canonical_raw or (row.url or "").strip()
+                if not canonical_url:
+                    canonical_url = f"web-scraping://{row.hash or scraping_id}"
+
+                source_text = source_name or (row.source_url or row.url or "unknown")
+
+                db.execute(
+                    text(
+                        """
+                        INSERT INTO articles (
+                            url, canonical_url, source, title, text, published_at,
+                            topic, reason, impact_score, hash, source_id
+                        ) VALUES (
+                            :url, :canonical_url, :source, :title, :text, :published_at,
+                            :topic, :reason, :impact_score, :hash, :source_id
+                        )
+                        ON CONFLICT (canonical_url) DO UPDATE SET
+                            url = EXCLUDED.url,
+                            source = EXCLUDED.source,
+                            title = EXCLUDED.title,
+                            text = EXCLUDED.text,
+                            published_at = EXCLUDED.published_at,
+                            topic = EXCLUDED.topic,
+                            reason = EXCLUDED.reason,
+                            impact_score = EXCLUDED.impact_score,
+                            hash = EXCLUDED.hash,
+                            source_id = EXCLUDED.source_id
+                        """
+                    ),
+                    {
+                        "url": row.url or canonical_url,
+                        "canonical_url": canonical_url,
+                        "source": source_text,
+                        "title": safe_title,
+                        "text": safe_text,
+                        "published_at": row.published_at,
+                        "topic": topic,
+                        "reason": reason_text,
+                        "impact_score": effective_score,
+                        "hash": row.hash,
+                        "source_id": source_id,
+                    },
+                )
+
+                db.execute(
+                    text(
+                        """
+                        UPDATE web_scraping
+                        SET status = 'processed',
+                            processed_at = CURRENT_TIMESTAMP,
+                            analysis = true,
+                            error_message = NULL
+                        WHERE id = :id
+                        """
+                    ),
+                    {"id": scraping_id},
+                )
                 db.commit()
                 success_count += 1
-            except Exception as e:
+            except Exception as exc:
                 db.rollback()
+                error_text = str(exc)[:1000]
+                db.execute(
+                    text(
+                        """
+                        UPDATE web_scraping
+                        SET status = 'failed',
+                            error_message = :error,
+                            processed_at = CURRENT_TIMESTAMP,
+                            analysis = false
+                        WHERE id = :id
+                        """
+                    ),
+                    {"id": scraping_id, "error": error_text},
+                )
+                db.commit()
                 failed_count += 1
-                errors.append(f"Failed to analyze article {getattr(article, 'id', 'unknown')}: {e}")
+                errors.append(f"Failed to process web_scraping {scraping_id}: {exc}")
 
-                updated = False
-                if supports_analysis_flag:
-                    article.analysis = False
-                    updated = True
-                if supports_error_field:
-                    article.error_message = str(e)
-                    updated = True
-                if supports_updated_at:
-                    article.updated_at = datetime.utcnow()
-                    updated = True
-
-                if updated:
-                    db.add(article)
-                    db.commit()
-
-    except Exception as e:
+    except Exception as exc:
         db.rollback()
-        errors.append(f"Error fetching articles for analysis: {e}")
+        errors.append(f"Error fetching web_scraping rows for analysis: {exc}")
     finally:
         db.close()
 

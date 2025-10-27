@@ -1,13 +1,15 @@
-"use client";
+﻿"use client";
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import {
+  AlertTriangle,
   Bell,
   CheckCircle2,
   ChevronDown,
   Clock,
+  Cpu,
   LayoutDashboard,
   Link2,
   Loader2,
@@ -71,6 +73,7 @@ type UrlAnalysisResponse = {
     raw_impact_meta?: Record<string, unknown> | null;
   };
 };
+
 
 type CategoryOption = {
   value: string;
@@ -198,6 +201,8 @@ export default function TechImpactMonitor() {
   const [singleAnalysisMessage, setSingleAnalysisMessage] = useState<string | null>(null);
   const [singleAnalysisResult, setSingleAnalysisResult] = useState<UrlAnalysisResponse | null>(null);
   const [showAnalyzeModal, setShowAnalyzeModal] = useState(false);
+  const [batchStatus, setBatchStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const [batchMessage, setBatchMessage] = useState<string | null>(null);
 
   const [sortOption, setSortOption] = useState<SortOption>("impact_desc");
 
@@ -250,6 +255,33 @@ export default function TechImpactMonitor() {
   useEffect(() => {
     fetchArticles();
   }, [fetchArticles]);
+
+  const handleTriggerBatchAnalysis = useCallback(async () => {
+    if (batchStatus === "loading") {
+      return;
+    }
+    setBatchStatus("loading");
+    setBatchMessage("กำลังส่งงานไปยังระบบวิเคราะห์...");
+    try {
+      const res = await fetch(`${API_BASE}/api/v2/process-scraping/all-news`, {
+        method: "POST",
+      });
+      if (!res.ok) {
+        const detail = await res.text();
+        throw new Error(detail || `HTTP ${res.status}`);
+      }
+      const payload = (await res.json()) as Record<string, unknown>;
+      const taskId = typeof payload?.task_id === "string" ? payload.task_id : "unknown";
+      setBatchStatus("success");
+      setBatchMessage("Task queued: " + taskId);
+    } catch (error) {
+      console.error("Failed to trigger batch analysis:", error);
+      const message = (error as Error).message ?? "ไม่สามารถสั่งงานวิเคราะห์ได้";
+      setBatchStatus("error");
+      setBatchMessage(message);
+    }
+  }, [batchStatus]);
+
 
   useEffect(() => {
     setPage(1);
@@ -610,6 +642,16 @@ export default function TechImpactMonitor() {
               <span>Analyze URL</span>
             </button>
 
+            <button
+              type="button"
+              onClick={handleTriggerBatchAnalysis}
+              disabled={batchStatus === "loading"}
+              className="inline-flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-700 transition hover:border-emerald-300 hover:bg-emerald-100 focus:outline-none focus:ring-2 focus:ring-emerald-300 disabled:cursor-not-allowed disabled:opacity-70 dark:border-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-200 dark:hover:bg-emerald-900/30 dark:focus:ring-emerald-700"
+            >
+              {batchStatus === "loading" ? <Loader2 className="h-4 w-4 animate-spin" /> : <Cpu className="h-4 w-4" />}
+              <span>วิเคราะห์ข่าวทั้งหมด</span>
+            </button>
+
             <ThemeToggle />
           </div>
         </div>
@@ -739,8 +781,29 @@ export default function TechImpactMonitor() {
                   )}
                 </div>
               </div>
-            </div>
           </div>
+          </div>
+
+          {batchMessage && (
+            <div
+              className={`mb-4 flex items-center gap-2 rounded-lg px-3 py-2 text-xs ${
+                batchStatus === "error"
+                  ? "border border-red-200 bg-red-50 text-red-600 dark:border-red-900/40 dark:bg-red-900/20 dark:text-red-200"
+                  : "border border-emerald-200 bg-emerald-50 text-emerald-700 dark:border-emerald-900/40 dark:bg-emerald-900/20 dark:text-emerald-200"
+              }`}
+            >
+              {batchStatus === "loading" ? (
+                <Loader2 className="h-4 w-4 animate-spin" />
+              ) : batchStatus === "error" ? (
+                <AlertTriangle className="h-4 w-4" />
+              ) : (
+                <Cpu className="h-4 w-4" />
+              )}
+              <span>
+                {batchStatus === "loading" ? "กำลังส่งงานไปยังระบบวิเคราะห์..." : batchMessage}
+              </span>
+            </div>
+          )}
 
           {notice && (
             <div className="mb-4 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-700 dark:border-amber-900/40 dark:bg-amber-900/20 dark:text-amber-200">
@@ -1068,3 +1131,4 @@ function BrainIcon() {
     </span>
   );
 }
+
